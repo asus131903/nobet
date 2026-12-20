@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nöbet Listesi</title>
+<meta name="description" content="Aylık yoğun bakım ve servis nöbet listesi hazırlama ve denetleme aracı. Yalnız izinli üyeler için.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h10' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<main id="main"><p class="loading">Yükleniyor…</p></main>
+<noscript><p class="loading">Bu araç JavaScript gerektirir.</p></noscript>
+<script src="config.js"></script>
+<script src="lib/supabase.js"></script>
+<script src="lib/exceljs.min.js"></script>
+<script src="solver.js"></script>
+<script src="mip.js"></script>
+<script src="requests.js"></script>
+<script src="store.js"></script>
+<script src="excel.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

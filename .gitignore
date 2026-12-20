@@ -1,0 +1,9 @@
+# Yayına gitmeyenler: gerçek ad içeren SQL, testler, çıktılar
+supabase/
+*.xlsx
+*.test.js
+test/
+tests/
+.playwright-mcp/
+node_modules/
+*.log
